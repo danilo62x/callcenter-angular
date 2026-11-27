@@ -1,0 +1,423 @@
+{
+  "brand": "NimbusCall",
+  "nav": {
+    "features": "Features",
+    "pricing": "Pricing",
+    "about": "About",
+    "contact": "Contact",
+    "login": "Sign in",
+    "getStarted": "Start free",
+    "dashboard": "Dashboard"
+  },
+  "common": {
+    "search": "Search",
+    "noResults": "No results found",
+    "previous": "Previous",
+    "next": "Next",
+    "showing": "Showing {{from}}–{{to}} of {{total}}",
+    "viewAll": "View all",
+    "save": "Save",
+    "cancel": "Cancel",
+    "create": "Create",
+    "close": "Close",
+    "clear": "Clear",
+    "all": "All",
+    "theme": "Theme",
+    "details": "Details",
+    "today": "Today",
+    "last7": "Last 7 days",
+    "last30": "Last 30 days"
+  },
+  "cookie": {
+    "title": "We use cookies",
+    "desc": "We use cookies to improve your experience and analyze traffic.",
+    "policy": "Privacy policy",
+    "accept": "Accept",
+    "decline": "Decline"
+  },
+  "landing": {
+    "hero": {
+      "badge": "Cloud call center platform",
+      "title": "Answer more calls, with less waiting.",
+      "subtitle": "Smart queues, predictive dialer, built-in softphone and live metrics — everything for your voice operation in one platform.",
+      "ctaPrimary": "Open dashboard",
+      "ctaSecondary": "Talk to sales",
+      "noCard": "No credit card · Set up in minutes"
+    },
+    "stats": {
+      "calls": "Calls/month",
+      "agents": "Active agents",
+      "sla": "Avg. service level",
+      "uptime": "Uptime"
+    },
+    "features": {
+      "title": "Everything your center needs",
+      "subtitle": "From call routing to the supervisor report.",
+      "items": {
+        "queues": { "title": "Queues & routing", "desc": "Route calls by skill, priority and SLA with real-time queues." },
+        "dialer": { "title": "Auto dialer", "desc": "Predictive campaigns and power dialing with cadence control." },
+        "softphone": { "title": "Built-in softphone", "desc": "Handle calls in the browser with mute, hold, transfer and recording." },
+        "metrics": { "title": "Live metrics", "desc": "AHT, ASA, service level and agent occupancy in real time." },
+        "recording": { "title": "Recording & quality", "desc": "Record 100% of calls and monitor service quality." },
+        "integrations": { "title": "Integrations", "desc": "Connect CRM, helpdesk and webhooks in a few clicks." }
+      }
+    },
+    "how": {
+      "title": "How it works",
+      "subtitle": "Your operation live in three steps.",
+      "steps": {
+        "s1": { "title": "Set up queues", "desc": "Create queues, define SLAs and assign agents by skill." },
+        "s2": { "title": "Connect agents", "desc": "Agents log in via the browser softphone — no install." },
+        "s3": { "title": "Monitor live", "desc": "Track calls, occupancy and service level in real time." }
+      }
+    },
+    "integrations": {
+      "title": "Works with your tools",
+      "subtitle": "CRM, helpdesk, ERP and more."
+    },
+    "faqTitle": "Frequently asked questions",
+    "faq": {
+      "q1": "Do I need to install any software?",
+      "a1": "No. The softphone runs in the browser; agents only need a headset and internet.",
+      "q2": "Do you offer a predictive dialer?",
+      "a2": "Yes — predictive, power and preview campaigns, plus cadence control.",
+      "q3": "Are calls recorded?",
+      "a3": "You can record 100% of calls, with storage and search by period."
+    },
+    "cta": {
+      "title": "Ready to cut wait times?",
+      "subtitle": "Get started today and put your voice center live in minutes.",
+      "button": "Create free account"
+    },
+    "footer": {
+      "tagline": "The call center platform that scales with your operation.",
+      "rights": "All rights reserved.",
+      "privacy": "Privacy",
+      "docs": "Docs",
+      "help": "Help"
+    }
+  },
+  "pricing": {
+    "title": "Plans for every operation size",
+    "subtitle": "Billed per agent. Cancel anytime.",
+    "perAgent": "/agent/mo",
+    "popular": "Most popular",
+    "cta": "Get started",
+    "plans": {
+      "starter": { "name": "Starter", "desc": "For small teams getting started.", "f1": "Up to 5 agents", "f2": "Unlimited queues", "f3": "Browser softphone", "f4": "Basic reports" },
+      "pro": { "name": "Pro", "desc": "For growing centers.", "f1": "Up to 50 agents", "f2": "Auto dialer", "f3": "Call recording", "f4": "Live metrics" },
+      "enterprise": { "name": "Enterprise", "desc": "For large operations.", "f1": "Unlimited agents", "f2": "Dedicated SLA", "f3": "Custom integrations", "f4": "24/7 support" }
+    }
+  },
+  "about": {
+    "title": "About NimbusCall",
+    "subtitle": "We make voice communication simple, measurable and human.",
+    "missionTitle": "Our mission",
+    "mission": "Help companies serve better, cut wait times and turn every call into a great experience.",
+    "stats": { "calls": "Calls processed", "clients": "Active clients", "countries": "Countries", "uptime": "Uptime" },
+    "valuesTitle": "Our values",
+    "values": {
+      "v1": { "title": "Customer focus", "desc": "Every decision starts with the caller's experience." },
+      "v2": { "title": "Transparency", "desc": "Clear metrics, no black box." },
+      "v3": { "title": "Reliability", "desc": "Redundant, always-available infrastructure." }
+    }
+  },
+  "contact": {
+    "title": "Get in touch",
+    "subtitle": "Our team replies within one business day.",
+    "info": {
+      "email": "Email",
+      "phone": "Phone",
+      "address": "Address",
+      "addressValue": "Av. Paulista, 1000 — São Paulo, SP"
+    },
+    "form": {
+      "name": "Name",
+      "email": "Email",
+      "subject": "Subject",
+      "message": "Message",
+      "send": "Send message",
+      "sending": "Sending...",
+      "success": "Message sent successfully!",
+      "errors": {
+        "name": "Enter your name",
+        "email": "Enter a valid email",
+        "subject": "Enter a subject",
+        "message": "Message must be at least 10 characters"
+      }
+    }
+  },
+  "auth": {
+    "loginTitle": "Welcome back",
+    "loginSubtitle": "Sign in to access your contact center",
+    "registerTitle": "Create your account",
+    "registerSubtitle": "Get your voice operation live",
+    "forgotTitle": "Reset password",
+    "forgotSubtitle": "We'll send a reset link to your email",
+    "name": "Full name",
+    "email": "Email",
+    "password": "Password",
+    "remember": "Remember me",
+    "forgot": "Forgot password?",
+    "loginCta": "Sign in",
+    "loggingIn": "Signing in...",
+    "registerCta": "Create account",
+    "registering": "Creating account...",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "agree": "I agree to the Terms of Use and Privacy Policy.",
+    "loginError": "Couldn't sign in. Check your details.",
+    "loginSuccess": "Signed in successfully!",
+    "registerSuccess": "Account created successfully!",
+    "backToLogin": "Back to login",
+    "sendLink": "Send link",
+    "sent": "Link sent! Check your email.",
+    "errors": { "agree": "You must accept the terms." },
+    "demoTitle": "Demo account",
+    "demoHint": "Any email and password work too."
+  },
+  "appNav": {
+    "main": "Operation",
+    "manage": "Management",
+    "insights": "Insights",
+    "dashboard": "Dashboard",
+    "softphone": "Workspace",
+    "calls": "Calls",
+    "queues": "Queues",
+    "agents": "Agents",
+    "campaigns": "Campaigns",
+    "settings": "Settings",
+    "collapse": "Collapse",
+    "logout": "Log out",
+    "searchPlaceholder": "Search call, agent, number...",
+    "notifications": "Notifications",
+    "proTitle": "Pro plan",
+    "proDesc": "Unlock the predictive dialer",
+    "viewCampaigns": "View campaigns"
+  },
+  "notifications": {
+    "queueSpike": "Wait spike in queue {{name}}",
+    "slaBreach": "SLA breach in {{name}}",
+    "campaignDone": "Campaign {{name}} completed"
+  },
+  "statuses": {
+    "available": "Available",
+    "on-call": "On call",
+    "paused": "Paused",
+    "offline": "Offline"
+  },
+  "callStatus": {
+    "ringing": "Ringing",
+    "in-progress": "In progress",
+    "completed": "Completed",
+    "abandoned": "Abandoned",
+    "missed": "Missed"
+  },
+  "direction": {
+    "inbound": "Inbound",
+    "outbound": "Outbound"
+  },
+  "disposition": {
+    "label": "Disposition",
+    "placeholder": "Select disposition",
+    "sale": "Sale made",
+    "callback": "Call back later",
+    "not-interested": "Not interested",
+    "no-answer": "No answer",
+    "resolved": "Resolved",
+    "voicemail": "Voicemail",
+    "none": "No disposition"
+  },
+  "campaignStatus": {
+    "running": "Running",
+    "paused": "Paused",
+    "scheduled": "Scheduled",
+    "completed": "Completed"
+  },
+  "outcome": {
+    "pending": "Pending",
+    "contacted": "Contacted",
+    "converted": "Converted",
+    "failed": "Failed"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "welcome": "Good shift, {{name}}. Here's your center in real time.",
+    "kpis": {
+      "callsToday": "Calls today",
+      "waiting": "Waiting",
+      "aht": "AHT (avg)",
+      "asa": "ASA (answer)",
+      "serviceLevel": "Service level",
+      "abandonRate": "Abandon rate",
+      "occupancy": "Occupancy"
+    },
+    "byHourTitle": "Calls by hour",
+    "byHourSubtitle": "Inbound vs. outbound across the day",
+    "directionTitle": "By direction",
+    "queueTitle": "By queue",
+    "liveQueues": "Live queues",
+    "liveAgents": "Live agents",
+    "agentsOnline": "{{count}} online",
+    "waitingShort": "waiting",
+    "slaTrend": "Service level trend"
+  },
+  "softphone": {
+    "title": "Workspace",
+    "subtitle": "Your agent desk — answer, dial and wrap up calls.",
+    "dialPlaceholder": "Enter number",
+    "call": "Call",
+    "incoming": "Incoming call",
+    "onCall": "On call",
+    "dialing": "Dialing...",
+    "ended": "Call ended",
+    "idle": "No active call",
+    "idleHint": "Use the keypad to dial or wait for the next in queue.",
+    "mute": "Mute",
+    "unmute": "Unmute",
+    "hold": "Hold",
+    "resume": "Resume",
+    "transfer": "Transfer",
+    "end": "End",
+    "muted": "Muted",
+    "onHold": "On hold",
+    "contactData": "Contact data",
+    "unknownContact": "Unknown contact",
+    "history": "Recent history",
+    "noHistory": "No previous calls from this contact.",
+    "notes": "Call notes",
+    "notesPlaceholder": "Note the key points of the call...",
+    "saveDisposition": "Save disposition",
+    "dispositionSaved": "Disposition saved!",
+    "nextInQueue": "Next in queue",
+    "queueEmpty": "Queue empty. Nice work!",
+    "answer": "Answer",
+    "callStarted": "Call started",
+    "myStatus": "My status",
+    "waitingSince": "waiting for"
+  },
+  "calls": {
+    "title": "Calls",
+    "subtitle": "History and details of every call.",
+    "columns": {
+      "contact": "Contact",
+      "direction": "Direction",
+      "agent": "Agent",
+      "queue": "Queue",
+      "status": "Status",
+      "duration": "Duration",
+      "time": "Time",
+      "disposition": "Disposition"
+    },
+    "filters": {
+      "direction": "Direction",
+      "status": "Status",
+      "queue": "Queue",
+      "period": "Period"
+    },
+    "detailTitle": "Call detail",
+    "recording": "Recording",
+    "transcript": "Transcript",
+    "transcriptMock": "[00:02] Agent: Hello, thanks for calling NimbusCall, how can I help?\n[00:09] Customer: Hi, I'd like to know about renewing my plan.\n[00:15] Agent: Sure! Let me check your account right now.",
+    "noContact": "No name",
+    "waitTime": "Wait time",
+    "playRecording": "Play recording"
+  },
+  "queues": {
+    "title": "Queues",
+    "subtitle": "Real-time routing and SLA across queues.",
+    "waiting": "Waiting",
+    "serviceLevel": "Service level",
+    "longestWait": "Longest wait",
+    "agents": "Agents",
+    "slaTarget": "SLA target",
+    "withinSla": "within SLA",
+    "noWaiting": "No calls waiting"
+  },
+  "agents": {
+    "title": "Agents",
+    "subtitle": "Supervise status, extensions and agent performance.",
+    "columns": {
+      "agent": "Agent",
+      "extension": "Extension",
+      "status": "Status",
+      "queue": "Queue",
+      "calls": "Calls today",
+      "aht": "AHT"
+    },
+    "setStatus": "Change status",
+    "statusChanged": "Status updated to {{status}}"
+  },
+  "campaigns": {
+    "title": "Campaigns",
+    "subtitle": "Active dialing, progress and conversion.",
+    "newCampaign": "New campaign",
+    "progress": "Progress",
+    "conversion": "Conversion",
+    "dialed": "Dialed",
+    "contacts": "contacts",
+    "start": "Start",
+    "pause": "Pause",
+    "started": "Campaign started!",
+    "paused": "Campaign paused.",
+    "created": "Campaign created!",
+    "callerId": "Caller ID",
+    "queue": "Queue",
+    "startDate": "Start",
+    "contactsTitle": "Campaign contacts",
+    "form": {
+      "name": "Campaign name",
+      "total": "Total contacts",
+      "queue": "Target queue",
+      "callerId": "Caller ID",
+      "startDate": "Start date",
+      "errors": {
+        "name": "Enter the campaign name",
+        "total": "Enter the total contacts",
+        "callerId": "Enter the caller ID"
+      }
+    }
+  },
+  "settings": {
+    "title": "Settings",
+    "subtitle": "Manage your profile, telephony and preferences.",
+    "saved": "Settings saved!",
+    "tabs": { "profile": "Profile", "telephony": "Telephony", "queues": "Queues", "notifications": "Notifications" },
+    "profile": {
+      "title": "Profile data",
+      "name": "Name",
+      "email": "Email",
+      "role": "Role",
+      "extension": "Extension"
+    },
+    "telephony": {
+      "title": "Telephony & extensions",
+      "sipServer": "SIP server",
+      "extension": "Extension",
+      "codec": "Preferred codec",
+      "autoAnswer": "Auto answer",
+      "autoAnswerDesc": "Automatically answer queue calls.",
+      "recording": "Record calls",
+      "recordingDesc": "Record 100% of answered calls."
+    },
+    "queues": {
+      "title": "My queues",
+      "desc": "Queues you receive calls from."
+    },
+    "notifications": {
+      "title": "Notifications",
+      "queueAlerts": "Queue alerts",
+      "queueAlertsDesc": "Notify when wait exceeds the SLA.",
+      "slaAlerts": "SLA alerts",
+      "slaAlertsDesc": "Notify when service level drops.",
+      "campaignAlerts": "Campaign alerts",
+      "campaignAlertsDesc": "Notify when a campaign completes."
+    }
+  },
+  "notFound": {
+    "title": "Page not found",
+    "desc": "The page you're looking for doesn't exist or was moved.",
+    "back": "Back to dashboard",
+    "home": "Go home"
+  }
+}

@@ -1,0 +1,423 @@
+{
+  "brand": "NimbusCall",
+  "nav": {
+    "features": "Recursos",
+    "pricing": "Preços",
+    "about": "Sobre",
+    "contact": "Contato",
+    "login": "Entrar",
+    "getStarted": "Começar grátis",
+    "dashboard": "Painel"
+  },
+  "common": {
+    "search": "Buscar",
+    "noResults": "Nenhum resultado encontrado",
+    "previous": "Anterior",
+    "next": "Próximo",
+    "showing": "Mostrando {{from}}–{{to}} de {{total}}",
+    "viewAll": "Ver tudo",
+    "save": "Salvar",
+    "cancel": "Cancelar",
+    "create": "Criar",
+    "close": "Fechar",
+    "clear": "Limpar",
+    "all": "Todos",
+    "theme": "Tema",
+    "details": "Detalhes",
+    "today": "Hoje",
+    "last7": "Últimos 7 dias",
+    "last30": "Últimos 30 dias"
+  },
+  "cookie": {
+    "title": "Nós usamos cookies",
+    "desc": "Utilizamos cookies para melhorar sua experiência e analisar o tráfego.",
+    "policy": "Política de privacidade",
+    "accept": "Aceitar",
+    "decline": "Recusar"
+  },
+  "landing": {
+    "hero": {
+      "badge": "Plataforma de call center na nuvem",
+      "title": "Atenda mais chamadas, com menos espera.",
+      "subtitle": "Filas inteligentes, discador preditivo, softphone integrado e métricas ao vivo — tudo em uma só plataforma para sua operação de voz.",
+      "ctaPrimary": "Acessar painel",
+      "ctaSecondary": "Falar com vendas",
+      "noCard": "Sem cartão de crédito · Configuração em minutos"
+    },
+    "stats": {
+      "calls": "Chamadas/mês",
+      "agents": "Agentes ativos",
+      "sla": "Nível de serviço médio",
+      "uptime": "Disponibilidade"
+    },
+    "features": {
+      "title": "Tudo que sua central precisa",
+      "subtitle": "Da distribuição de chamadas ao relatório do supervisor.",
+      "items": {
+        "queues": { "title": "Filas & distribuição", "desc": "Roteie chamadas por habilidade, prioridade e SLA com filas em tempo real." },
+        "dialer": { "title": "Discador automático", "desc": "Campanhas preditivas e power dialing com controle de cadência." },
+        "softphone": { "title": "Softphone integrado", "desc": "Atenda no navegador com mudo, espera, transferência e gravação." },
+        "metrics": { "title": "Métricas ao vivo", "desc": "TMA, TME, nível de serviço e ocupação dos agentes em tempo real." },
+        "recording": { "title": "Gravação & qualidade", "desc": "Grave 100% das chamadas e monitore a qualidade do atendimento." },
+        "integrations": { "title": "Integrações", "desc": "Conecte CRM, helpdesk e webhooks com poucos cliques." }
+      }
+    },
+    "how": {
+      "title": "Como funciona",
+      "subtitle": "Sua operação no ar em três passos.",
+      "steps": {
+        "s1": { "title": "Configure filas", "desc": "Crie filas, defina SLAs e distribua agentes por habilidade." },
+        "s2": { "title": "Conecte os agentes", "desc": "Agentes entram pelo softphone do navegador — sem instalação." },
+        "s3": { "title": "Acompanhe ao vivo", "desc": "Monitore chamadas, ocupação e nível de serviço em tempo real." }
+      }
+    },
+    "integrations": {
+      "title": "Integra com suas ferramentas",
+      "subtitle": "CRM, helpdesk, ERP e mais."
+    },
+    "faqTitle": "Perguntas frequentes",
+    "faq": {
+      "q1": "Preciso instalar algum software?",
+      "a1": "Não. O softphone roda direto no navegador; agentes só precisam de fone e internet.",
+      "q2": "Vocês oferecem discador preditivo?",
+      "a2": "Sim, com campanhas preditivas, power e preview, além de controle de cadência.",
+      "q3": "As chamadas são gravadas?",
+      "a3": "Você pode gravar 100% das chamadas, com armazenamento e busca por período."
+    },
+    "cta": {
+      "title": "Pronto para reduzir o tempo de espera?",
+      "subtitle": "Comece hoje e coloque sua central de voz no ar em minutos.",
+      "button": "Criar conta grátis"
+    },
+    "footer": {
+      "tagline": "A plataforma de call center que cresce com a sua operação.",
+      "rights": "Todos os direitos reservados.",
+      "privacy": "Privacidade",
+      "docs": "Documentação",
+      "help": "Ajuda"
+    }
+  },
+  "pricing": {
+    "title": "Planos para cada tamanho de operação",
+    "subtitle": "Cobrança por agente. Cancele quando quiser.",
+    "perAgent": "/agente/mês",
+    "popular": "Mais popular",
+    "cta": "Começar agora",
+    "plans": {
+      "starter": { "name": "Starter", "desc": "Para times pequenos começando agora.", "f1": "Até 5 agentes", "f2": "Filas ilimitadas", "f3": "Softphone no navegador", "f4": "Relatórios básicos" },
+      "pro": { "name": "Pro", "desc": "Para centrais em crescimento.", "f1": "Até 50 agentes", "f2": "Discador automático", "f3": "Gravação de chamadas", "f4": "Métricas ao vivo" },
+      "enterprise": { "name": "Enterprise", "desc": "Para grandes operações.", "f1": "Agentes ilimitados", "f2": "SLA dedicado", "f3": "Integrações sob medida", "f4": "Suporte 24/7" }
+    }
+  },
+  "about": {
+    "title": "Sobre a NimbusCall",
+    "subtitle": "Tornamos a comunicação por voz simples, mensurável e humana.",
+    "missionTitle": "Nossa missão",
+    "mission": "Ajudar empresas a atender melhor, reduzir o tempo de espera e transformar cada chamada em uma boa experiência.",
+    "stats": { "calls": "Chamadas processadas", "clients": "Clientes ativos", "countries": "Países", "uptime": "Disponibilidade" },
+    "valuesTitle": "Nossos valores",
+    "values": {
+      "v1": { "title": "Foco no cliente", "desc": "Cada decisão começa pela experiência de quem liga." },
+      "v2": { "title": "Transparência", "desc": "Métricas claras, sem caixa-preta." },
+      "v3": { "title": "Confiabilidade", "desc": "Infraestrutura redundante e disponível." }
+    }
+  },
+  "contact": {
+    "title": "Fale com a gente",
+    "subtitle": "Nossa equipe responde em até um dia útil.",
+    "info": {
+      "email": "E-mail",
+      "phone": "Telefone",
+      "address": "Endereço",
+      "addressValue": "Av. Paulista, 1000 — São Paulo, SP"
+    },
+    "form": {
+      "name": "Nome",
+      "email": "E-mail",
+      "subject": "Assunto",
+      "message": "Mensagem",
+      "send": "Enviar mensagem",
+      "sending": "Enviando...",
+      "success": "Mensagem enviada com sucesso!",
+      "errors": {
+        "name": "Informe seu nome",
+        "email": "Informe um e-mail válido",
+        "subject": "Informe um assunto",
+        "message": "A mensagem deve ter ao menos 10 caracteres"
+      }
+    }
+  },
+  "auth": {
+    "loginTitle": "Bem-vindo de volta",
+    "loginSubtitle": "Entre para acessar sua central de atendimento",
+    "registerTitle": "Crie sua conta",
+    "registerSubtitle": "Coloque sua operação de voz no ar",
+    "forgotTitle": "Recuperar senha",
+    "forgotSubtitle": "Enviaremos um link de redefinição para seu e-mail",
+    "name": "Nome completo",
+    "email": "E-mail",
+    "password": "Senha",
+    "remember": "Lembrar de mim",
+    "forgot": "Esqueceu a senha?",
+    "loginCta": "Entrar",
+    "loggingIn": "Entrando...",
+    "registerCta": "Criar conta",
+    "registering": "Criando conta...",
+    "noAccount": "Ainda não tem conta?",
+    "hasAccount": "Já tem uma conta?",
+    "agree": "Concordo com os Termos de Uso e a Política de Privacidade.",
+    "loginError": "Não foi possível entrar. Verifique seus dados.",
+    "loginSuccess": "Login realizado com sucesso!",
+    "registerSuccess": "Conta criada com sucesso!",
+    "backToLogin": "Voltar para o login",
+    "sendLink": "Enviar link",
+    "sent": "Link enviado! Verifique seu e-mail.",
+    "errors": { "agree": "Você precisa aceitar os termos." },
+    "demoTitle": "Conta demo",
+    "demoHint": "Qualquer e-mail e senha também funcionam."
+  },
+  "appNav": {
+    "main": "Operação",
+    "manage": "Gestão",
+    "insights": "Análises",
+    "dashboard": "Painel",
+    "softphone": "Atendimento",
+    "calls": "Chamadas",
+    "queues": "Filas",
+    "agents": "Agentes",
+    "campaigns": "Campanhas",
+    "settings": "Configurações",
+    "collapse": "Recolher",
+    "logout": "Sair",
+    "searchPlaceholder": "Buscar chamada, agente, número...",
+    "notifications": "Notificações",
+    "proTitle": "Plano Pro",
+    "proDesc": "Desbloqueie o discador preditivo",
+    "viewCampaigns": "Ver campanhas"
+  },
+  "notifications": {
+    "queueSpike": "Pico de espera na fila {{name}}",
+    "slaBreach": "SLA estourado em {{name}}",
+    "campaignDone": "Campanha {{name}} concluída"
+  },
+  "statuses": {
+    "available": "Disponível",
+    "on-call": "Em chamada",
+    "paused": "Em pausa",
+    "offline": "Offline"
+  },
+  "callStatus": {
+    "ringing": "Tocando",
+    "in-progress": "Em andamento",
+    "completed": "Finalizada",
+    "abandoned": "Abandonada",
+    "missed": "Perdida"
+  },
+  "direction": {
+    "inbound": "Entrada",
+    "outbound": "Saída"
+  },
+  "disposition": {
+    "label": "Tabulação",
+    "placeholder": "Selecione a tabulação",
+    "sale": "Venda realizada",
+    "callback": "Retornar depois",
+    "not-interested": "Sem interesse",
+    "no-answer": "Não atendeu",
+    "resolved": "Resolvido",
+    "voicemail": "Caixa postal",
+    "none": "Sem tabulação"
+  },
+  "campaignStatus": {
+    "running": "Ativa",
+    "paused": "Pausada",
+    "scheduled": "Agendada",
+    "completed": "Concluída"
+  },
+  "outcome": {
+    "pending": "Pendente",
+    "contacted": "Contatado",
+    "converted": "Convertido",
+    "failed": "Falhou"
+  },
+  "dashboard": {
+    "title": "Painel",
+    "welcome": "Bom turno, {{name}}. Veja sua central em tempo real.",
+    "kpis": {
+      "callsToday": "Chamadas hoje",
+      "waiting": "Em espera",
+      "aht": "TMA (médio)",
+      "asa": "TME (atendimento)",
+      "serviceLevel": "Nível de serviço",
+      "abandonRate": "Taxa de abandono",
+      "occupancy": "Ocupação"
+    },
+    "byHourTitle": "Chamadas por hora",
+    "byHourSubtitle": "Entrada vs. saída ao longo do dia",
+    "directionTitle": "Por direção",
+    "queueTitle": "Por fila",
+    "liveQueues": "Filas em tempo real",
+    "liveAgents": "Agentes ao vivo",
+    "agentsOnline": "{{count}} online",
+    "waitingShort": "esperando",
+    "slaTrend": "Tendência de nível de serviço"
+  },
+  "softphone": {
+    "title": "Atendimento",
+    "subtitle": "Seu posto de trabalho — atenda, disque e tabule chamadas.",
+    "dialPlaceholder": "Digite o número",
+    "call": "Ligar",
+    "incoming": "Chamada recebida",
+    "onCall": "Em chamada",
+    "dialing": "Discando...",
+    "ended": "Chamada encerrada",
+    "idle": "Nenhuma chamada ativa",
+    "idleHint": "Use o teclado para discar ou aguarde a próxima da fila.",
+    "mute": "Mudo",
+    "unmute": "Ativar som",
+    "hold": "Espera",
+    "resume": "Retomar",
+    "transfer": "Transferir",
+    "end": "Encerrar",
+    "muted": "Mudo ativado",
+    "onHold": "Em espera",
+    "contactData": "Dados do contato",
+    "unknownContact": "Contato desconhecido",
+    "history": "Histórico recente",
+    "noHistory": "Sem chamadas anteriores deste contato.",
+    "notes": "Notas do atendimento",
+    "notesPlaceholder": "Anote os pontos importantes da chamada...",
+    "saveDisposition": "Salvar tabulação",
+    "dispositionSaved": "Tabulação salva!",
+    "nextInQueue": "Próximas na fila",
+    "queueEmpty": "Fila vazia. Bom trabalho!",
+    "answer": "Atender",
+    "callStarted": "Chamada iniciada",
+    "myStatus": "Meu status",
+    "waitingSince": "aguardando há"
+  },
+  "calls": {
+    "title": "Chamadas",
+    "subtitle": "Histórico e detalhes de todas as chamadas.",
+    "columns": {
+      "contact": "Contato",
+      "direction": "Direção",
+      "agent": "Agente",
+      "queue": "Fila",
+      "status": "Status",
+      "duration": "Duração",
+      "time": "Horário",
+      "disposition": "Tabulação"
+    },
+    "filters": {
+      "direction": "Direção",
+      "status": "Status",
+      "queue": "Fila",
+      "period": "Período"
+    },
+    "detailTitle": "Detalhe da chamada",
+    "recording": "Gravação",
+    "transcript": "Transcrição",
+    "transcriptMock": "[00:02] Agente: Olá, obrigado por ligar para a NimbusCall, em que posso ajudar?\n[00:09] Cliente: Oi, queria saber sobre a renovação do meu plano.\n[00:15] Agente: Claro! Vou verificar sua conta agora mesmo.",
+    "noContact": "Sem nome",
+    "waitTime": "Tempo de espera",
+    "playRecording": "Reproduzir gravação"
+  },
+  "queues": {
+    "title": "Filas",
+    "subtitle": "Distribuição e SLA das filas em tempo real.",
+    "waiting": "Em espera",
+    "serviceLevel": "Nível de serviço",
+    "longestWait": "Maior espera",
+    "agents": "Agentes",
+    "slaTarget": "Meta SLA",
+    "withinSla": "dentro do SLA",
+    "noWaiting": "Sem chamadas em espera"
+  },
+  "agents": {
+    "title": "Agentes",
+    "subtitle": "Supervisione status, ramais e desempenho dos agentes.",
+    "columns": {
+      "agent": "Agente",
+      "extension": "Ramal",
+      "status": "Status",
+      "queue": "Fila",
+      "calls": "Chamadas hoje",
+      "aht": "TMA"
+    },
+    "setStatus": "Alterar status",
+    "statusChanged": "Status atualizado para {{status}}"
+  },
+  "campaigns": {
+    "title": "Campanhas",
+    "subtitle": "Discagem ativa, progresso e conversão.",
+    "newCampaign": "Nova campanha",
+    "progress": "Progresso",
+    "conversion": "Conversão",
+    "dialed": "Discados",
+    "contacts": "contatos",
+    "start": "Iniciar",
+    "pause": "Pausar",
+    "started": "Campanha iniciada!",
+    "paused": "Campanha pausada.",
+    "created": "Campanha criada!",
+    "callerId": "Bina (caller ID)",
+    "queue": "Fila",
+    "startDate": "Início",
+    "contactsTitle": "Contatos da campanha",
+    "form": {
+      "name": "Nome da campanha",
+      "total": "Total de contatos",
+      "queue": "Fila de destino",
+      "callerId": "Bina (caller ID)",
+      "startDate": "Data de início",
+      "errors": {
+        "name": "Informe o nome da campanha",
+        "total": "Informe o total de contatos",
+        "callerId": "Informe a bina"
+      }
+    }
+  },
+  "settings": {
+    "title": "Configurações",
+    "subtitle": "Gerencie seu perfil, telefonia e preferências.",
+    "saved": "Configurações salvas!",
+    "tabs": { "profile": "Perfil", "telephony": "Telefonia", "queues": "Filas", "notifications": "Notificações" },
+    "profile": {
+      "title": "Dados do perfil",
+      "name": "Nome",
+      "email": "E-mail",
+      "role": "Função",
+      "extension": "Ramal"
+    },
+    "telephony": {
+      "title": "Telefonia & ramais",
+      "sipServer": "Servidor SIP",
+      "extension": "Ramal",
+      "codec": "Codec preferido",
+      "autoAnswer": "Atendimento automático",
+      "autoAnswerDesc": "Atender chamadas da fila automaticamente.",
+      "recording": "Gravar chamadas",
+      "recordingDesc": "Gravar 100% das chamadas atendidas."
+    },
+    "queues": {
+      "title": "Minhas filas",
+      "desc": "Filas em que você recebe chamadas."
+    },
+    "notifications": {
+      "title": "Notificações",
+      "queueAlerts": "Alertas de fila",
+      "queueAlertsDesc": "Avisar quando a espera ultrapassar o SLA.",
+      "slaAlerts": "Alertas de SLA",
+      "slaAlertsDesc": "Notificar quando o nível de serviço cair.",
+      "campaignAlerts": "Alertas de campanha",
+      "campaignAlertsDesc": "Avisar ao concluir uma campanha."
+    }
+  },
+  "notFound": {
+    "title": "Página não encontrada",
+    "desc": "A página que você procura não existe ou foi movida.",
+    "back": "Voltar ao painel",
+    "home": "Ir para o início"
+  }
+}
